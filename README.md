@@ -1,3 +1,5 @@
+[![DOI](https://zenodo.org/badge/github/1486807067.svg)](https://doi.org/10.5281/zenodo.24923447)
+
 # PBEM: Probability-Based Equilibrium Model
 
 Reference implementation of the model in Brooks N, Tagar Z, *A probability-based equilibrium model of spatial accessibility to healthcare: application to emergency departments in Israel* (International Journal of Health Geographics, submitted).
