@@ -54,4 +54,4 @@ MIT. See LICENSE.
 
 ## Citation
 
-Brooks N, Tagar Z. PBEM: Probability-Based Equilibrium Model [computer program]. Version 1.0.0. Zenodo; 2026. doi:[10.5281/zenodo.24923448]
+Brooks N, Tagar Z. PBEM: Probability-Based Equilibrium Model [computer program]. Version 1.0.0. Zenodo; 2026. doi:doi:[10.5281/zenodo.24923448](https://doi.org/10.5281/zenodo.24923448)
