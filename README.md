@@ -6,6 +6,8 @@ Reference implementation of the model in Brooks N, Tagar Z, *A probability-based
 
 PBEM allocates each locality's population across all facilities with a Huff-type probability. A facility's attractiveness depends on its own supply-demand ratio, and that ratio depends on the allocation. The model is therefore solved as a damped fixed-point iteration. It returns, for each locality, a supply-demand ratio (SDR) and a travel cost (TC), and, for each facility, its allocated demand.
 
+PBEM is not specific to emergency departments: any facilities with fixed capacity, a population and a travel-cost matrix can be used." People outside health often find methods through code rather than journals.
+
 ## Requirements
 
 Python 3.9 or later, and numpy. The demo also needs pandas and matplotlib.
